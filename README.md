@@ -46,7 +46,7 @@
 
 **Hackathons**
 
-**5+ Wins**
+**7+ Wins | 3x Judge**
 
 </td>
 
@@ -56,7 +56,7 @@
 
 **Finals**
 
-**16+ Grand Finals**
+**19+ Grand Finals**
 
 </td>
 
