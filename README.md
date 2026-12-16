@@ -3,7 +3,7 @@
 <!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:111827,100:312e81&text=PARIKSHIT%20SHARMA&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=BUILDING%20AT%20THE%20INTERSECTION%20OF%20AI%20%C3%97%20WEB3%20%C3%97%20FULL-STACK&descAlignY=58&descSize=14&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:111827,100:312e81&text=ARNAV%20CHOUKSEY&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=BUILDING%20AT%20THE%20INTERSECTION%20OF%20AI%20%C3%97%20WEB3%20%C3%97%20FULL-STACK&descAlignY=58&descSize=14&animation=fadeIn" width="100%"/>
 </p>
 
 <h3 align="center">
@@ -19,13 +19,13 @@
   <a href="https://github.com/ElonCoding">
     <img src="https://img.shields.io/badge/GitHub-ElonCoding-111827?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/parikshitsharma-onchain">
-    <img src="https://img.shields.io/badge/LinkedIn-Parikshit%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/arnavchouksey/">
+    <img src="https://img.shields.io/badge/LinkedIn-Arnav%20Chouksey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://x.com/parikshitbuilds">
-    <img src="https://img.shields.io/badge/X-@parikshitbuilds-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  <a href="https://x.com/ArnavChouksey">
+    <img src="https://img.shields.io/badge/X-@ArnavChouksey-000000?style=for-the-badge&logo=x&logoColor=white"/>
   </a>
-  <a href="mailto:sharmaparikshit405@gmail.com">
+  <a href="mailto:arnav.onchain@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
@@ -317,7 +317,7 @@ My goal is simple:
 
 <div align="center">
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElonCoding&theme=2077&animation=load&name=Parikshit+Sharma)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElonCoding&theme=2077&animation=load&name=Arnav+Chouksey)
 
 </div>
 
@@ -352,15 +352,15 @@ My goal is simple:
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://linkedin.com/in/parikshitsharma-onchain">
+<a href="https://www.linkedin.com/in/arnavchouksey/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="mailto:sharmaparikshit405@gmail.com">
+<a href="mailto:arnav.onchain@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
-<a href="https://x.com/parikshitbuilds">
+<a href="https://x.com/ArnavChouksey">
 <img src="https://skillicons.dev/icons?i=twitter"/>
 </a>
 
